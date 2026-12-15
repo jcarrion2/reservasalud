@@ -1,0 +1,12 @@
+== EVIDENCIA E3 · alumno=E010 · repo=jcarrion2/reservasalud · rama=docs/bitacora-sesion-1 · commit=cb76c8e · hora=2026-12-15T18:34:59Z
+== QUÉ DEMUESTRA: Reserva creada, historial y SMS en Mailpit
+== ORDEN: python /home/javier/ayuda-lab2/reserva.py
+
+201 {"id": 1, "profesional": "Dra. Lucía Ferrer", "especialidad": "cardiologia", "inicio": "2026-12-22T11:00:00", "fin": "2026-12-22T11:45:00"}
+200 [{"id": 1, "profesional": "Dra. Lucía Ferrer", "especialidad": "cardiologia", "inicio": "2026-12-22T11:00:00", "fin": "2026-12-22T11:45:00", "estado": "activa"}]
+{"To": [{"Name": "", "Address": "600111444@sms.reservasalud.test"}], "Snippet": "ReservaSalud: cita de cardiologia el 22/12/2026 a las 11:00 con Dra. Lucía Ferrer. Ref. 1"}
+422 {'detail': 'Especialidad desconocida'}
+422 {'detail': 'Teléfono no válido'}
+422 {'detail': 'Faltan datos del paciente'}
+
+== CÓDIGO DE SALIDA: 0

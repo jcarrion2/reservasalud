@@ -1,0 +1,36 @@
+== EVIDENCIA E5 · alumno=E010 · repo=jcarrion2/reservasalud · rama=docs/bitacora-sesion-1 · commit=cb76c8e · hora=2026-12-15T18:35:00Z
+== QUÉ DEMUESTRA: Hotspots y bus factor del historial; V(G) con Ruff
+== ORDEN: bash -c git log --format= --name-only | grep -v '^$' | sort | uniq -c | sort -rn | head -8; git shortlog -sn HEAD -- src/citas_api/servicio_citas.py; git log lab2-inicio -15 --format='%s'; ruff check src --select C901 --config 'lint.mccabe.max-complexity=1' --output-format concise
+
+     10 src/citas_api/servicio_citas.py
+      3 src/citas_api/main.py
+      2 requirements.txt
+      2 requirements.in
+      1 tests/caracterizacion/test_ejemplo_reservar.py
+      1 tests/caracterizacion/conftest.py
+      1 tests/caracterizacion/__init__.py
+      1 tests/__init__.py
+     8	Marta Ruiz
+     2	Óscar Lema
+chore: punto de partida del Lab 2
+feat(dominio): módulo agenda para la refactorización
+hotfix horario hasta 19:30
+docs: README
+quitar espacios del teléfono también en el historial
+wip justificantes
+no permitir fines de semana
+validar teléfono
+historial de paciente
+docker compose para desarrollo
+arreglo cancelar: 24h y SMS
+cancelar citas
+fix: cardiología dura 45 minutos
+añadir SMS de confirmación
+Primera versión de la API de citas
+src/citas_api/servicio_citas.py:40:9: C901 `crear_tablas` is too complex (3 > 1)
+src/citas_api/servicio_citas.py:67:9: C901 `reservar` is too complex (13 > 1)
+src/citas_api/servicio_citas.py:143:9: C901 `cancelar` is too complex (5 > 1)
+src/citas_api/servicio_citas.py:176:9: C901 `historial` is too complex (2 > 1)
+Found 4 errors.
+
+== CÓDIGO DE SALIDA: 1

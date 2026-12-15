@@ -1,0 +1,6 @@
+== EVIDENCIA E4 · alumno=E010 · repo=jcarrion2/reservasalud · rama=docs/bitacora-sesion-1 · commit=cb76c8e · hora=2026-12-15T18:40:43Z
+== QUÉ DEMUESTRA: Línea base de SonarQube Cloud en main
+== ORDEN: curl -fsS https://sonarcloud.io/api/measures/component?component=jcarrion2_reservasalud&metricKeys=ncloc,sqale_index,sqale_debt_ratio,sqale_rating,vulnerabilities,security_hotspots,duplicated_lines_density
+
+{"component":{"id":"AaJ6_WQ7xGJxALwiVcuA","key":"jcarrion2_reservasalud","name":"reservasalud","qualifier":"TRK","measures":[{"metric":"duplicated_lines_density","value":"0.0","bestValue":true},{"metric":"ncloc","value":"431"},{"metric":"vulnerabilities","value":"7","bestValue":false},{"metric":"sqale_debt_ratio","value":"0.3","bestValue":false},{"metric":"security_hotspots","value":"0","bestValue":true},{"metric":"sqale_index","value":"36","bestValue":false},{"metric":"sqale_rating","value":"1.0","bestValue":true}]}}
+== CÓDIGO DE SALIDA: 0
