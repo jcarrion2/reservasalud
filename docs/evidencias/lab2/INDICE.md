@@ -14,3 +14,5 @@
 | E9 | Refactorización por pasos y caracterización en verde sin el servicio heredado | [E9_20261215T190327Z.txt](E9_20261215T190327Z.txt) | `051ada7` |  |
 | E10a | Medición: cinco ejecuciones de cada suite | [E10a_20261215T190832Z.txt](E10a_20261215T190832Z.txt) | `a53f47c` |  |
 | E10b | Pruebas unitarias en verde con servicios ReservaSalud parados | [E10b_20261215T190917Z.txt](E10b_20261215T190917Z.txt) | `a53f47c` |  |
+| E11a | Prueba de fuego: dos contratos rotos | [E11a_20261215T191033Z.txt](E11a_20261215T191033Z.txt) | `01c77a5` |  |
+| E11b | Tres contratos de arquitectura cumplidos | [E11b_20261215T191033Z.txt](E11b_20261215T191033Z.txt) | `01c77a5` |  |
