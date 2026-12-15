@@ -1,0 +1,2 @@
+# Identificador publico de SonarQube, no es un secreto
+sonar-project.properties:generic-api-key:3

@@ -1,0 +1,11 @@
+rules:
+  - id: sql-construida-con-cadenas
+    languages: [python]
+    severity: ERROR
+    message: SQL dinámico; utilizar parámetros SQL con nombre (CWE-89).
+    metadata:
+      cwe: "CWE-89: Improper Neutralization of Special Elements used in an SQL Command"
+      plan_acs: "§8 Seguridad"
+    patterns:
+      - pattern: sqlalchemy.text($CONSULTA, ...)
+      - pattern-not: sqlalchemy.text("...", ...)
