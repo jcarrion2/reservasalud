@@ -16,3 +16,5 @@
 | E10b | Pruebas unitarias en verde con servicios ReservaSalud parados | [E10b_20261215T190917Z.txt](E10b_20261215T190917Z.txt) | `a53f47c` |  |
 | E11a | Prueba de fuego: dos contratos rotos | [E11a_20261215T191033Z.txt](E11a_20261215T191033Z.txt) | `01c77a5` |  |
 | E11b | Tres contratos de arquitectura cumplidos | [E11b_20261215T191033Z.txt](E11b_20261215T191033Z.txt) | `01c77a5` |  |
+| E13a | G1 en rojo: Trivy bloquea la CVE de python-multipart | [E13a_20261215T195000Z.txt](E13a_20261215T195000Z.txt) | `fc096c7` |  |
+| E13b | G1 y G2 en verde: cuatro checks superados | [E13b_20261215T195548Z.txt](E13b_20261215T195548Z.txt) | `3b066c0` |  |
