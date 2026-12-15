@@ -1,0 +1,11 @@
+== EVIDENCIA E1 · alumno=E010 · repo=jcarrion2/reservasalud · rama=docs/ia-y-evidencias · commit=da60bfb · hora=2026-12-15T17:57:00Z
+== QUÉ DEMUESTRA: Versiones del equipo
+== ORDEN: bash -c python3 --version; git --version; docker --version; docker compose version; make --version | head -1
+
+Python 3.12.3
+git version 2.43.0
+Docker version 29.9.0, build f415da8
+Docker Compose version v5.6.0
+GNU Make 4.3
+
+== CÓDIGO DE SALIDA: 0

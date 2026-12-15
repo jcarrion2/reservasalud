@@ -1,0 +1,6 @@
+== EVIDENCIA E2b · alumno=E010 · repo=jcarrion2/reservasalud · rama=main · commit=da60bfb · hora=2026-12-15T17:57:05Z
+== QUÉ DEMUESTRA: Ruleset activo en el repositorio
+== ORDEN: gh api repos/{owner}/{repo}/rulesets
+
+[{"id":29606694,"name":"main protegida","target":"branch","source_type":"Repository","source":"jcarrion2/reservasalud","enforcement":"active","node_id":"RRS_lACqUmVwb3NpdG9yec5ZS3sezgHDwyY","_links":{"self":{"href":"https://api.github.com/repos/jcarrion2/reservasalud/rulesets/29606694"},"html":{"href":"https://github.com/jcarrion2/reservasalud/rules/29606694"}},"created_at":"2026-12-15T18:38:19.176+01:00","updated_at":"2026-12-15T18:38:19.203+01:00"}]
+== CÓDIGO DE SALIDA: 0
