@@ -1,0 +1,7 @@
+== EVIDENCIA E14c · alumno=E010 · repo=jcarrion2/reservasalud · rama=docs/pruebas-de-fuego · commit=21f5d0e · hora=2026-12-15T20:27:06Z
+== QUÉ DEMUESTRA: G3: estado del PR sin aprobacion
+== ORDEN: gh pr view 16 --json mergeStateStatus,reviewDecision
+
+{"mergeStateStatus":"BLOCKED","reviewDecision":"REVIEW_REQUIRED"}
+
+== CÓDIGO DE SALIDA: 0
