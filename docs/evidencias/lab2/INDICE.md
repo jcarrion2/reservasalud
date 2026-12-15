@@ -20,3 +20,5 @@
 | E13b | G1 y G2 en verde: cuatro checks superados | [E13b_20261215T195548Z.txt](E13b_20261215T195548Z.txt) | `3b066c0` |  |
 | E12a | G0: Gitleaks bloquea un secreto falso | [E12a_20261215T201157Z.txt](E12a_20261215T201157Z.txt) | `9f7669b` |  |
 | E12b | G0: import-linter bloquea un import prohibido | [E12b_20261215T201158Z.txt](E12b_20261215T201158Z.txt) | `9f7669b` |  |
+| E14b | G3: fusion sin aprobacion rechazada | [E14b_20261215T202705Z.txt](E14b_20261215T202705Z.txt) | `21f5d0e` |  |
+| E14c | G3: estado del PR sin aprobacion | [E14c_20261215T202706Z.txt](E14c_20261215T202706Z.txt) | `21f5d0e` |  |
