@@ -1,0 +1,7 @@
+== EVIDENCIA E15 · alumno=E010 · repo=jcarrion2/reservasalud · rama=docs/evidencia-final · commit=928577b · hora=2026-12-15T21:34:02Z
+== QUÉ DEMUESTRA: Release v1.0.0 con paquete de evidencias
+== ORDEN: gh release view v1.0.0 --json tagName,url,assets
+
+{"assets":[{"apiUrl":"https://api.github.com/repos/jcarrion2/reservasalud/releases/assets/887249112","contentType":"application/x-gtar","createdAt":"2026-12-15T21:34:01Z","digest":"sha256:3576524e37b285a77d3399e2cff32f224242a0d27b868559c14284c589e4ed87","downloadCount":0,"id":"RA_kwDOWUt7Hs404ljY","label":"","name":"evidencias-lab2-E010.tar.gz","size":9466,"state":"uploaded","updatedAt":"2026-12-15T21:34:02Z","url":"https://github.com/jcarrion2/reservasalud/releases/download/v1.0.0/evidencias-lab2-E010.tar.gz"},{"apiUrl":"https://api.github.com/repos/jcarrion2/reservasalud/releases/assets/887249114","contentType":"application/octet-stream","createdAt":"2026-12-15T21:34:01Z","digest":"sha256:ab2fe0c37c026d975e3ba248cda781808b4222131ca8dc28f65cd6ee33d621e4","downloadCount":0,"id":"RA_kwDOWUt7Hs404lja","label":"","name":"evidencias-lab2-E010.tar.gz.sha256","size":94,"state":"uploaded","updatedAt":"2026-12-15T21:34:02Z","url":"https://github.com/jcarrion2/reservasalud/releases/download/v1.0.0/evidencias-lab2-E010.tar.gz.sha256"}],"tagName":"v1.0.0","url":"https://github.com/jcarrion2/reservasalud/releases/tag/v1.0.0"}
+
+== CÓDIGO DE SALIDA: 0

@@ -24,3 +24,4 @@
 | E14c | G3: estado del PR sin aprobacion | [E14c_20261215T202706Z.txt](E14c_20261215T202706Z.txt) | `21f5d0e` | https://github.com/jcarrion2/reservasalud/pull/16 |
 | E14a | G1: Semgrep bloquea SQL construido con cadenas | [E14a_20261215T203820Z.txt](E14a_20261215T203820Z.txt) | `da88e4c` | https://github.com/jcarrion2/reservasalud/actions/runs/49639998458 |
 | E8 | Revisión de IA | [E8_revision-ia.md](E8_revision-ia.md) | 3f3f809 | https://github.com/jcarrion2/reservasalud/pull/9 |
+| E15 | Release v1.0.0 con paquete de evidencias | [E15_20261215T213402Z.txt](E15_20261215T213402Z.txt) | `928577b` |  |
