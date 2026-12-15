@@ -1,0 +1,14 @@
+== EVIDENCIA E9 · alumno=E010 · repo=jcarrion2/reservasalud · rama=refactor/puertos-adaptadores · commit=051ada7 · hora=2026-12-15T19:03:27Z
+== QUÉ DEMUESTRA: Refactorización por pasos y caracterización en verde sin el servicio heredado
+== ORDEN: bash -c git log --oneline main..HEAD; ls src/citas_api/servicio_citas.py 2>&1; pytest -m caracterizacion -q
+
+051ada7 refactor: retirar servicio heredado
+b777112 refactor(api): raiz de composicion
+56be255 refactor(adaptadores): persistencia, notificacion y reloj
+442f583 refactor(aplicacion): casos de uso
+f5234d7 refactor(dominio): modelos, errores y puertos
+ls: cannot access 'src/citas_api/servicio_citas.py': No such file or directory
+..............................                                           [100%]
+30 passed in 6.43s
+
+== CÓDIGO DE SALIDA: 0
